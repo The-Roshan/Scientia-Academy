@@ -1,0 +1,151 @@
+Version 1.2.4
+    Added:
+        - WP 6.7.1 compatibility
+
+    Fixed:
+        - Improve theme styles
+        - Update plugins to their latest version
+        - Scripts libraries are updated
+
+    Changed:
+        - Update demo data
+
+Version 1.2.3
+    Added:
+        - WP 6.6.2 compatibility
+
+    Fixed:
+        - Improve theme styles
+        - Update plugins to their latest version
+        - Scripts libraries are updated
+
+    Changed:
+        - Update demo data
+
+Version 1.2.2
+
+    Fixed:
+        - Update plugins to their latest version
+
+Version 1.2.1
+
+    Fixed:
+        - Update plugins to their latest version
+    
+    Removed:
+        - elegro Crypto Payment plugin
+
+Version 1.2.0
+    Added:
+        - WP 6.4.3 compatibility
+        - Added: Twitter (x) icons
+        - QuickCal plugin
+		- Compatibility with The GDPR Framework plugin
+
+    Fixed:
+        - Improve theme styles
+        - Update plugins to their latest version
+        - Scripts libraries are updated
+
+    Changed:
+        - Update demo data
+    
+    Removed:
+        - Booked Appointments plugin
+		- Cookie Information plugin
+
+Version 1.1.0
+    Added:
+    - Compatibility with QuickCal plugin
+
+    Fixed:
+    - Improve theme styles
+    - Update plugins to their latest version
+    - Scripts libraries are updated
+
+    Changed:
+    - Update demo data
+
+Version 1.0.7
+	Added:
+		- WP 6.3.1 compatibility
+    	- TikTok Icons
+
+	Fixed:
+		- Update plugins to their latest versions
+		- Improve theme styles
+		
+	Changed:
+		- Update demo data
+
+Version 1.0.6.1
+	Fixed:
+		- Improve theme styles
+
+Version 1.0.6
+	Fixed:
+		- Import Essential Grid 3.0.17+ plugin
+		- Update plugins to their latest versions
+
+Version 1.0.5
+	Added:
+		- WP 6.1.1 compatibility
+
+	Fixed:
+		- Update plugins to their latest versions
+		- Improve theme styles
+
+Version 1.0.4
+	Added:
+		- WP 6.0.2 compatibility
+
+	Fixed:
+		- Update plugins to their latest versions
+		- Improve theme styles
+
+	Changed:
+		- Update demo data
+
+Version 1.0.3
+	Added:
+		- WP 6.0.1 compatibility
+
+	Fixed:
+		- Update plugins to their latest versions
+		- Improve theme styles
+
+	Changed:
+		- Update demo data
+
+Version 1.0.2
+	Added:
+		- WP 5.9 compatibility
+		- PHP 8 compatibility
+		- TRX Updater plugin
+
+	Fixed:
+		- Update plugins to their latest versions
+
+	Changed:
+		- Update demo data
+
+Version v.1.0.1
+	Added:
+		- Compatibility PHP 7.4
+		- Compatibility WP 5.6
+
+	Fix
+		- ThemeREX plugin vulnerability
+		- Update Essential Grid plugin to latest version
+
+Release – v.1.0 (1.0.61.2)
+    - Plugin TRX Addons has been modified. Bugs fixes:
+        1. ...\trx_addons\components\api\js_composer\js_composer.js (line - 27)
+        2. ...\trx_addons\components\api\js_composer\js_composer.php (line - 69)
+        3. ...\trx_addons\components\widgets\slider\slider.js (lines - 355, 543)
+        4. ...\trx_addons\components\cpt\layouts\layouts.php (lines - 44)
+        5. ...\trx_addons\components\api\gutenberg\gutenberg.php (lines - 205)
+        6. ...\trx_addons\includes\plugin.options.components.php (lines - 19, 24, 85)
+        7. ...\trx_addons\includes\plugin.options.customizer.php (line - 650)
+        8. ...\trx_addons\includes\plugin.options.php (line - 652)
+        9. ...\trx_addons\js\trx_addons.front.js (lines - 704, 717, 1140)

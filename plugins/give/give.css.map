@@ -1,0 +1,7 @@
+{
+"version": 3,
+"mappings": "AAAA;oEACoE;AAKpE;;;;qEAIsE;EACrE,MAAM,EAAE,IAAI;;;AAIb,wDAAyD;EACxD,YAAY,EAAE,cAAc;EAC5B,aAAa,EAAE,cAAc;EAC7B,UAAU,EAAE,MAAM",
+"sources": ["give.scss"],
+"names": [],
+"file": "give.css"
+}
